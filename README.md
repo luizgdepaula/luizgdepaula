@@ -27,11 +27,6 @@ Tenho interesse em desenvolvimento de software, sistemas de gestão, automaçõe
 
 ## Projetos em destaque
 
-### Street Doces
-Sistema de gestão desenvolvido para apoiar a operação de um negócio real, com recursos de vendas, produtos, estoque, financeiro, funcionários e relatórios.
-
-[Ver repositório](https://github.com/luizgdepaula/street-doces)
-
 ### D'Nexo
 Projeto de soluções digitais para empreendedores, com sistemas de gestão, vitrines digitais, catálogos e automações.
 
